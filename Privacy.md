@@ -1,29 +1,29 @@
-Datenschutzrichtlinie für Sokobot
-Gültig ab: 31.07.2024
+Privacy Policy for Sokobot
+Effective from: July 31, 2024
 
-1. Einleitung
-Diese Datenschutzrichtlinie erklärt, wie Sokobot (im Folgenden "der Bot" oder "wir") Informationen sammelt, verwendet und schützt. Indem Sie Sokobot nutzen, stimmen Sie den in dieser Richtlinie beschriebenen Verfahren zu.
+1. Introduction
+This Privacy Policy explains how Sokobot (hereinafter "the bot" or "we") collects, uses, and protects information. By using Sokobot, you agree to the practices described in this policy.
 
-2. Betreiberinformationen
-Sokobot wird betrieben von T0biii (im Folgenden "Betreiber"). 
+2. Operator Information
+Sokobot is operated by T0biii (hereinafter the "Operator").
 
-3. Welche Daten werden gesammelt?
-Sokobot sammelt keine persönlichen Daten im herkömmlichen Sinne (wie Namen, E-Mail-Adressen oder IP-Adressen). Die einzige Art von Daten, die verarbeitet wird, sind Reaktionen der Benutzer auf Nachrichten innerhalb des Spiels auf Discord.
+3. What Data Is Collected?
+Sokobot does not collect any personal data in the conventional sense (such as names, email addresses, or IP addresses). The only type of data processed is users' reactions to messages within the game on Discord.
 
-4. Zweck der Datensammlung
-Die erhobenen Reaktionen der Benutzer werden ausschließlich zur Durchführung der Spielmechanik verwendet. Diese Daten werden verwendet, um das Spielerlebnis zu ermöglichen und zu verbessern. Es erfolgt keine langfristige Speicherung oder Weitergabe dieser Daten.
+4. Purpose of Data Collection
+The user reactions collected are used exclusively to carry out the game mechanics. This data is used to enable and improve the gaming experience. This data is not stored long-term or shared.
 
-5. Datenaufbewahrung
-Sokobot speichert keine Benutzerdaten dauerhaft. Alle Daten werden lediglich während der laufenden Spielsession verarbeitet und danach verworfen.
+5. Data Retention
+Sokobot does not permanently store any user data. All data is processed only during the current game session and then discarded.
 
-6. Weitergabe von Daten
-Es werden keine Daten, die durch die Nutzung von Sokobot gesammelt werden, an Dritte weitergegeben oder verkauft. Der Bot verwendet keine Drittanbieter-Dienste, die auf die Daten zugreifen könnten.
+6. Sharing of Data
+No data collected through the use of Sokobot is shared with or sold to third parties. The bot does not use any third-party services that could access the data.
 
-7. Sicherheit
-Wir bemühen uns, die Sicherheit der von Sokobot verarbeiteten Daten zu gewährleisten. Dennoch kann keine Methode der Datenübertragung über das Internet oder der elektronischen Speicherung absolut sicher sein. Daher können wir die absolute Sicherheit der Daten nicht garantieren.
+7. Security
+We strive to ensure the security of the data processed by Sokobot. However, no method of transmission over the internet or of electronic storage can be completely secure. Therefore, we cannot guarantee the absolute security of the data.
 
-8. Rechte der Benutzer
-Da Sokobot keine persönlichen Daten speichert, gibt es keine spezifischen Benutzerrechte in Bezug auf Zugriff, Korrektur oder Löschung von Daten.
+8. User Rights
+Since Sokobot does not store any personal data, there are no specific user rights with regard to access, correction, or deletion of data.
 
-9. Änderungen dieser Datenschutzrichtlinie
-Diese Datenschutzrichtlinie kann gelegentlich aktualisiert werden, um Änderungen der betrieblichen Praktiken oder aus anderen operativen, rechtlichen oder regulatorischen Gründen zu berücksichtigen. Wir werden die Änderungen auf der entsprechenden Plattform bekanntgeben. Die fortgesetzte Nutzung von Sokobot nach solchen Änderungen gilt als Zustimmung zu den neuen Richtlinien.
+9. Changes to This Privacy Policy
+This Privacy Policy may be updated from time to time to reflect changes in operational practices or for other operational, legal, or regulatory reasons. We will announce the changes on the relevant platform. Continued use of Sokobot after such changes constitutes acceptance of the new policy.
