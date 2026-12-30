@@ -2,7 +2,7 @@
 
 Sokobot ist ein [Sokoban](https://en.wikipedia.org/wiki/Sokoban)-Spiel als **Discord Activity**: Es läuft direkt in einem Sprach­kanal (oder DM) statt im Chat.
 
-Die Level werden zufällig generiert und werden mit jedem Level größer und schwerer. Kisten, die auf einem ❎ landen, werden zur festen Wand.
+Die Level werden zufällig generiert und werden mit jedem Level größer und schwerer. Kisten, die auf einem grünen Zielfeld landen, werden zur festen Wand.
 
 ## Steuerung
 - Pfeiltasten oder `WASD` zum Laufen, oder die Buttons auf dem Bildschirm (auch mobil)
