@@ -3,20 +3,24 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+    <link rel="icon" type="image/svg+xml" href="/src/bot.svg" />
     <title>Sokobot</title>
   </head>
   <body>
     <main id="app">
       <header>
-        <h1>Sokobot</h1>
+        <h1><img src="/src/bot.svg" alt="" />Sokobot</h1>
         <div id="status">
           <span id="level">Level 1</span>
+          <span id="crates"></span>
           <span id="player"></span>
         </div>
       </header>
       <div id="board-wrap">
         <canvas id="board"></canvas>
         <div id="win" hidden>
+          <div id="confetti" aria-hidden="true"></div>
+          <img src="/src/bot.svg" alt="" />
           <h2>Level cleared!</h2>
           <button id="next" type="button">Continue to level <span id="next-level"></span></button>
         </div>
@@ -26,10 +30,10 @@
         <button data-move="left" aria-label="Left">◀</button>
         <button data-move="down" aria-label="Down">▼</button>
         <button data-move="right" aria-label="Right">▶</button>
-        <button data-action="reset" class="wide">Reset (R)</button>
-        <button data-action="newmap" class="wide">New map (N)</button>
+        <button data-action="reset" class="wide">Reset <kbd>R</kbd></button>
+        <button data-action="newmap" class="wide">New map <kbd>N</kbd></button>
       </div>
-      <p id="hint">Move with the arrow keys or WASD. Push crates onto the ❎, where they lock in place.</p>
+      <p id="hint">Move with the arrow keys or WASD. Push crates onto the green targets, where they lock in place.</p>
     </main>
     <script type="module" src="/src/main.js"></script>
   </body>
